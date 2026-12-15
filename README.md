@@ -10,7 +10,7 @@ Analysis code accompanying the *PNAS Nexus* study of adipose eosinophil heteroge
 > **Paper:** Ruggiero-Ruff RE\*, **Qiu X\***, Vance L, He Y, Coss D, Godzik A, Nair MG. **Single-cell heterogeneity of adipose eosinophils is shaped by sex and RELMα and linked to macrophage communication networks in obesity.** *PNAS Nexus*. 2026;5(11):pgag365.
 > [Read the article](https://academic.oup.com/pnasnexus/article/5/11/pgag365/8995448) · [DOI: 10.1093/pnasnexus/pgag365](https://doi.org/10.1093/pnasnexus/pgag365) · \*Equal contribution (co-first authors).
 
-![Adipose Eosinophil Atlas Graphical Overview](figures/graphical_overview.png)
+
 
 ---
 
